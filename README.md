@@ -11,13 +11,6 @@
 - **Stack:** Bash, Powershell, Bat Files, PHP, Lazarus (Free Pascal), Python (learning), Perl.
 - **Status:** 📅 In development  
 
-## 🌐 Links
-- [GitHub](https://github.com/sivasmartins)  
-- [LinkedIn](https://linkedin.com/in/sivasmartins)
-- [Instagram](https://instagram.com/sivasmartins)  
-- [Facebook](https://facebook.com/sivasmartins)
-- [X](https://x.com/sivasmartins)
-
 ## 🛠 Technologies
 [![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff)](https://github.com/sivasmartins/INFRA/tree/main/bash)
 [![Bash Script](https://img.shields.io/badge/Bash_script-%23121011?logo=gnu-bash&logoColor=white)](#)
