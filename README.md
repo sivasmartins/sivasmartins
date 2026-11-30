@@ -1,6 +1,6 @@
 # Profile / Project
 
-**Hello, my name is Sivaldo. I hold a degree in Computer Science from UNESC (Universidade do Extremo Sul Catarinense).**
+**Hello, my name is Sivaldo.**
 
 ***Infrastructure analyst, and a wizard when it comes to "quick-fix" workarounds. ;)***
 
