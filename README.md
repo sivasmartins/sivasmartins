@@ -35,7 +35,7 @@
 
 
 ## 📜 License
-This project is under **MIT** License.
+
 
 ## 📬 Contact
 > [LinkedIn](https://linkedin.com/in/sivasmartins)
