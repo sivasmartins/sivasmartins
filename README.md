@@ -13,7 +13,7 @@
 
 ## 🌐 Links
 - [GitHub](https://github.com/sivasmartins)  
-- [LinkedIn](https://linkedin.com/in/sivasmartins)  
+- [LinkedIn](https://linkedin.com/in/sivasmartins)
 - [Instagram](https://instagram.com/sivasmartins)  
 - [Facebook](https://facebook.com/sivasmartins)
 - [X](https://x.com/sivasmartins)
@@ -38,12 +38,11 @@
 
 ## 📊 Statistics
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sivasmartins&show_icons=true&theme=tokyonight)
-
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sivasmartins&layout=compact&theme=tokyonight)
 
 
 ## 📜 License
-This project is under **MIT** [^1^] License.
+This project is under **MIT** License.
 
 ## 📬 Contact
-> [E-mail: seuemail@example.com](mailto:comingsoon@example.com)
+> [LinkedIn](https://linkedin.com/in/sivasmartins)
