@@ -13,7 +13,7 @@
 
 ## 🛠 Technologies
 [![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff)](https://github.com/sivasmartins/INFRA/tree/main/bash)
-[![Bash Script](https://img.shields.io/badge/Bash_script-%23121011?logo=gnu-bash&logoColor=white)]([#](https://github.com/sivasmartins/INFRA/tree/main/bash))
+[![Bash Script](https://img.shields.io/badge/Bash_script-%23121011?logo=gnu-bash&logoColor=white)](https://github.com/sivasmartins/INFRA/tree/main/bash)
 [![Bat Scripts](https://img.shields.io/badge/Bat_Scripts-02569B?logo=BAT&logoColor=white)](https://github.com/sivasmartins/INFRA/tree/main/bat)
 [![PowerShell](https://custom-icon-badges.demolab.com/badge/PowerShell-5391FE?logo=powershell-white&logoColor=fff)](#)
 [![PHP](https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white)](#)
